@@ -1,0 +1,22 @@
+/* DineFlow identity: warm parchment, dark cocoa, chili red, mustard, soft serif. */
+@theme {
+    --font-sans: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Fraunces', ui-serif, Georgia, serif;
+
+    --color-paper: #f6efe4;
+    --color-surface: #fffaf2;
+    --color-ink: #24140d;
+    --color-muted: #7a685a;
+    --color-line: #e8dccb;
+    --color-brand: #b5381f;
+    --color-brand-ink: #ffffff;
+    --color-side: #24140d;
+    --color-side-ink: #f6efe4;
+    --color-mustard: #e0a526;
+    --color-ok: #3c7a3a;
+    --color-warn: #a8670a;
+    --color-danger: #a83224;
+
+    --radius-ui: 6px;
+    --radius-panel: 10px;
+}
